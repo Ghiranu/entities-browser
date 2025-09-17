@@ -1,0 +1,98 @@
+[
+    {
+        "id":"436289643927647932",
+        "schema": "Person",
+        "properties":{
+            "name":"Adam Smith",
+            "address":{"id":"43289789432798"},
+            "age":22,
+            "qualified":false,
+            "companies":[{"id":"64372832674382"}, {"id":"743928749832749"}]
+        }
+    },
+    {
+        "id":"12231321321",
+        "schema": "Person",
+        "properties":{
+            "name":"John Doe",
+            "qualified":true
+        }
+    },
+    {
+        "id":"43289789432798",
+        "schema": "Address",
+        "properties":{
+            "name":"Manhattan Boulevard 55",
+            "number":55,
+            "city":"New York"
+        }
+    },
+    {
+        "id":"74329843982",
+        "schema": "Address",
+        "properties":{
+            "name":"Das ist Valter",
+            "number":2,
+            "city":"Munich"
+        }
+    },
+    {
+        "id":"8902198321",
+        "schema": "Address",
+        "properties":{
+            "name":"Louis Vouiton",
+            "number":222,
+            "city":"Paris"
+        }
+    },    
+    {
+        "id":"64372832674382",
+        "schema": "Company",
+        "properties":{
+            "name":"Acme Inc",
+            "taxId":"478392",
+            "address":[{"id":"74329843982"}, {"id":"8902198321"}],
+            "owner":[{"id":"12231321321"}]
+        } 
+    },    
+    {
+        "id":"743928749832749",
+        "schema": "Company",
+        "properties":{
+            "name":"ClosedCaptions Ltd",
+            "taxId":"432432"
+        } 
+    },    
+    {
+        "id":"76439842",
+        "schema": "Company",
+        "properties":{
+            "name":"Crazy Collective",
+            "taxId":"5432342"
+        } 
+    },    
+    {
+        "id":"98088090",
+        "schema": "Company",
+        "properties":{
+            "name":"Unknown knowledge",
+            "taxId":"78989"
+        } 
+    },    
+    {
+        "id":"64732869",
+        "schema": "Company",
+        "properties":{
+            "name":"GoodGuys",
+            "taxId":"67542"
+        } 
+    },    
+    {
+        "id":"4324324",
+        "schema": "Company",
+        "properties":{
+            "name":"BadGuys Ltd",
+            "taxId":"122121"
+        } 
+    }
+]
